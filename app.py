@@ -1,3 +1,4 @@
+# This is the flask application just for the testing and leaning purpose only
 from flask import Flask
 
 app = Flask(__name__)
