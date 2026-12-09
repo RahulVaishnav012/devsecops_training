@@ -1,0 +1,3 @@
+A branch should represent a focuseed work. 
+A short-lived brach is a temaporary git branch created for a single, small task (like fixing bug or adding one feature).
+It lives only for few hours to a couple of days before being merged into "main" and deleted
